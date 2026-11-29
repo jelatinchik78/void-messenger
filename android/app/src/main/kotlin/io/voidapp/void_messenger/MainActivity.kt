@@ -1,4 +1,4 @@
-package com.void.void_messenger
+package io.voidapp.void_messenger
 
 import io.flutter.embedding.android.FlutterActivity
 

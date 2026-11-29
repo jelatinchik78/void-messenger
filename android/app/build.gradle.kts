@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.void.void_messenger"
+    namespace = "io.voidapp.void_messenger"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.void.void_messenger"
+        applicationId = "io.voidapp.void_messenger"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
