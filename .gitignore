@@ -8,6 +8,7 @@ build/
 .idea/
 .vscode/
 *.iml
+*.apk
 android/.gradle/
 android/local.properties
 android/app/debug/
