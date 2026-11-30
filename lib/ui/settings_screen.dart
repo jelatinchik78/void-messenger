@@ -164,7 +164,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 padding: const EdgeInsets.all(16),
                 child: const Text(
                   'VOID — независимый клиент на Flutter и официальном TDLib. '
-                  'Не является продуктом Telegram. Данные хранятся локально на устройстве.',
+                  'Не является продуктом Telegram. Данные хранятся локально на устройстве. '
+                  'По умолчанию используются публичные ключи официального Android-клиента; '
+                  'свои можно ввести в разделе «Ключи Telegram API».',
                   style: TextStyle(fontSize: 13),
                 ),
               ),

@@ -2,7 +2,9 @@
 
 Лёгкий независимый клиент Telegram для телефона на Flutter + официальном **TDLib**.
 
-**Скачать APK для Android:** [последний Release](https://github.com/jelatinchik78/void-messenger/releases/latest) → `void-messenger-v0.1.0.apk`.etted
+**Скачать APK для Android:** [последний Release](https://github.com/jelatinchik78/void-messenger/releases/latest) → universal `void-messenger-v0.1.1.apk` или `...-arm64-v8a.apk` / `...-armeabi-v7a.apk`.
+
+Если Telegram не даёт создать свои ключи («Too many attempts»), приложение работает на публичных ключах официального Android-клиента. Свои ключи можно ввести в `Настройки → Ключи Telegram API`.
 
 - **Material 3** и продвинутая система тем
 - **Жидкое стекло** (`BackdropFilter` + полупрозрачные поверхности), полностью настраивается

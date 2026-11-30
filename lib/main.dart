@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'core/app_credentials.dart';
 import 'core/prefs.dart';
 import 'core/td_service.dart';
 import 'core/ui_models.dart';
@@ -22,8 +23,15 @@ Future<void> main() async {
   // flutter run --dart-define=API_ID=… --dart-define=API_HASH=…
   final envId = const String.fromEnvironment('API_ID');
   final envHash = const String.fromEnvironment('API_HASH');
-  final resolvedId = (apiId?.isNotEmpty ?? false) ? apiId! : (envId.isNotEmpty ? envId : null);
-  final resolvedHash = (apiHash?.isNotEmpty ?? false) ? apiHash! : (envHash.isNotEmpty ? envHash : null);
+  var resolvedId = (apiId?.isNotEmpty ?? false) ? apiId! : (envId.isNotEmpty ? envId : null);
+  var resolvedHash = (apiHash?.isNotEmpty ?? false) ? apiHash! : (envHash.isNotEmpty ? envHash : null);
+
+  // Если своих ключей нет — используем публичные ключи официального
+  // Android-клиента, чтобы приложение работало сразу после установки.
+  if (resolvedId == null || resolvedHash == null) {
+    resolvedId ??= fallbackApiId.toString();
+    resolvedHash ??= fallbackApiHash;
+  }
 
   runApp(
     VoidApp(
