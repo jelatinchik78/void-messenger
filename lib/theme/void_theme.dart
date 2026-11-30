@@ -228,7 +228,10 @@ class VoidTheme {
         ),
       ),
       listTileTheme: const ListTileThemeData(shape: RoundedRectangleBorder()),
-      textTheme: Typography.material2021().black.apply(
+      textTheme: (isDark
+              ? Typography.material2021().white
+              : Typography.material2021().black)
+          .apply(
         fontFamily: 'Roboto',
         decoration: null,
       ),

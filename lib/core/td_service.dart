@@ -43,7 +43,9 @@ class TdService extends ChangeNotifier {
       ..['hash'] = apiHash;
     _setPhase(AuthPhase.booting);
     try {
-      _runtime = await td.TdRuntime.start();
+      _runtime = await td.TdRuntime.start(
+        defaultTimeout: const Duration(seconds: 90),
+      );
       final client = _runtime!.createClient();
       _client = client;
 
@@ -194,6 +196,10 @@ class TdService extends ChangeNotifier {
   }
 
   String _prettyError(Object e) {
+    if (e is TimeoutException) {
+      return 'TDLib не смог связаться с Telegram. Проверьте интернет и VPN, '
+          'затем попробуйте ещё раз.';
+    }
     final s = e.toString();
     final m = RegExp(r'message:\s*([^\n}]+)').firstMatch(s);
     if (m != null) return m.group(1)!.trim();
