@@ -2,7 +2,7 @@
 
 Лёгкий независимый клиент Telegram для телефона на Flutter + официальном **TDLib**.
 
-**Скачать APK для Android:** [последний Release](https://github.com/jelatinchik78/void-messenger/releases/latest) → universal `void-messenger-v0.1.2.apk` или `...-arm64-v8a.apk` / `...-armeabi-v7a.apk`.
+**Скачать APK для Android:** [последний Release](https://github.com/jelatinchik78/void-messenger/releases/latest) → universal `void-messenger-v0.1.3.apk` или `...-arm64-v8a.apk` / `...-armeabi-v7a.apk`.
 
 **Важно:** публичные ключи из интернета не работают — Telegram возвращает `API_ID_PUBLISHED_FLOOD`. Нужны свои ключи из https://my.telegram.org/apps. Если сайт пишет «Too many attempts», подождите 2–24 часа и зайдите через мобильный интернет без VPN (IP должен совпадать со страной номера). Свои ключи можно заменить в `Настройки → Ключи Telegram API`.
 
