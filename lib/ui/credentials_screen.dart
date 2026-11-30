@@ -82,8 +82,20 @@ class _CredentialsScreenState extends State<CredentialsScreen> {
                     ),
                     const SizedBox(height: 10),
                     Text(
-                      'Нужны для входа через официальный TDLib. Создайте приложение на my.telegram.org/apps и скопируйте API ID и API hash.',
+                      'Для входа через TDLib нужны свои ключи. Telegram блокирует '
+                      'публичные ключи из интернета (ошибка API_ID_PUBLISHED_FLOOD), '
+                      'поэтому создайте приложение на my.telegram.org/apps.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                            color: Theme.of(context).colorScheme.onSurfaceVariant,
+                          ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      'Если сайт пишет «Too many attempts»: подождите 2–24 часа, '
+                      'зайдите через мобильный интернет без VPN (IP должен '
+                      'совпадать со страной номера), откройте сайт в '
+                      'incognito и не нажимайте «Create application» повторно.',
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
                             color: Theme.of(context).colorScheme.onSurfaceVariant,
                           ),
                     ),

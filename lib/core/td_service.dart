@@ -200,7 +200,12 @@ class TdService extends ChangeNotifier {
       return 'TDLib не смог связаться с Telegram. Проверьте интернет и VPN, '
           'затем попробуйте ещё раз.';
     }
-    final s = e.toString();
+    final raw = e.toString();
+    if (raw.contains('API_ID_PUBLISHED_FLOOD')) {
+      return 'Этот API ID публичный и заблокирован Telegram. '
+          'Создайте свои ключи на my.telegram.org/apps и введите их в приложении.';
+    }
+    final s = raw;
     final m = RegExp(r'message:\s*([^\n}]+)').firstMatch(s);
     if (m != null) return m.group(1)!.trim();
     return s.replaceFirst(RegExp(r'^.*?: '), '').trim();
